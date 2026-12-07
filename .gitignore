@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+# trained models are pickles; retrain them from data/sessions instead of sharing them
+data/models/
+*.pkl
+.DS_Store
+Thumbs.db
+desktop.ini

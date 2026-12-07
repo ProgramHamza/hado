@@ -1,0 +1,8 @@
+# PC app (pc_app/), Python 3.11 or newer
+numpy
+scikit-learn
+scikit-learn-extra   # KMedoids for model 1
+matplotlib
+bleak                # Bluetooth Low Energy client
+rich
+# The firmware (firmware/) runs on MicroPython on an ESP32-S3 and needs the aioble library on the board.
